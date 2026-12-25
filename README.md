@@ -11,7 +11,7 @@ Web dựng báo cáo FAI từ một báo cáo mẫu (.docx) và một thư mục
 3. **Tạo báo cáo**: thả folder ảnh hoặc file .zip, chọn máy dùng SIM hay eSIM.
 4. Kiểm tra các ô "Cần xem", điền thông tin, rồi **Xuất Word**.
 
-Chọn mức suy nghĩ Nhanh, Cân bằng hoặc Kỹ trước khi chạy. Nhiều báo cáo có thể chạy cùng lúc, chuyển qua lại bằng thanh tab phía trên.
+Chọn mức suy nghĩ Nhanh, Cân bằng hoặc Kỹ trước khi chạy. Thả nhiều folder hoặc nhiều .zip cùng lúc thì mỗi cái thành một báo cáo. Nhiều báo cáo có thể chạy cùng lúc, chuyển qua lại bằng thanh tab phía trên.
 
 ## Dữ liệu
 
